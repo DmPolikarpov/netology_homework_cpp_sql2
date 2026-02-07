@@ -12,7 +12,7 @@ endif()
 project ("netology_homework_cpp_sql2")
 
 # Добавьте источник в исполняемый файл этого проекта.
-add_executable (netology_homework_cpp_sql2 "netology_homework_cpp_sql2.cpp" "netology_homework_cpp_sql2.h")
+add_executable (netology_homework_cpp_sql2 "netology_homework_cpp_sql2.cpp"  )
 
 if (CMAKE_VERSION VERSION_GREATER 3.12)
   set_property(TARGET netology_homework_cpp_sql2 PROPERTY CXX_STANDARD 20)
